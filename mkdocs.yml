@@ -1,0 +1,72 @@
+site_name: Camera Driver Portfolio
+site_description: Learning notes, projects and progress log on the road to camera driver and sensor bring-up engineering.
+# TODO: replace anantshesh after creating the GitHub repo
+site_url: https://anantshesh.github.io/camera-driver-portfolio/
+repo_url: https://github.com/anantshesh/camera-driver-portfolio
+repo_name: anantshesh/camera-driver-portfolio
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.tabs.link
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+nav:
+  - Home: index.md
+  - Roadmap: roadmap.md
+  - Hardware: hardware.md
+  - Learning Notes:
+      - notes/index.md
+  - Projects:
+      - projects/index.md
+  - Progress Log:
+      - progress/index.md
+  - Interview Prep:
+      - interview/index.md
+  - Photography:
+      - photography/index.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+
+plugins:
+  - search
